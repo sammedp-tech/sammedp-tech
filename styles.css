@@ -217,3 +217,41 @@ section.section.wrap.about-recognition .cyberark-defender .badge-art{background:
 section.section.wrap.about-recognition .cyberark-defender .badge-art:before{border-color:#6e91b8!important}
 section.section.wrap.about-recognition .cyberark-defender .badge-art small{color:#fff!important}
 section.section.wrap.about-recognition .cyberark-defender .credential-link{color:#2873a7!important}
+
+
+/* CyberArk Defender: visible, high-contrast brand-inspired credential artwork */
+section.section.wrap.about-recognition .credential-card.cyberark-defender{display:flex!important;flex-direction:column!important;gap:0!important}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art{
+  display:flex!important;position:relative!important;isolation:isolate!important;
+  width:100%!important;min-height:138px!important;aspect-ratio:1/1!important;height:auto!important;
+  box-sizing:border-box!important;overflow:hidden!important;border:0!important;border-radius:7px!important;
+  padding:20px 12px!important;align-items:center!important;justify-content:center!important;
+  flex-direction:column!important;gap:8px!important;text-align:center!important;
+  color:#272d32!important;
+  background:linear-gradient(145deg,#ffffff 0%,#f5f8fa 54%,#e9f1f5 100%)!important;
+}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art:before{
+  content:""!important;position:absolute!important;z-index:-1!important;inset:auto -24px -42px auto!important;
+  width:145px!important;height:145px!important;border:20px solid #016a95!important;
+  transform:rotate(45deg)!important;border-radius:24px!important;opacity:.95!important;
+}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art:after{
+  content:""!important;position:absolute!important;z-index:-1!important;left:-38px!important;top:-42px!important;
+  width:105px!important;height:105px!important;background:#cbff66!important;
+  transform:rotate(45deg)!important;border-radius:18px!important;opacity:.95!important;
+}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art span{
+  display:block!important;color:#016a95!important;font:800 13px/1.2 'Manrope'!important;
+  letter-spacing:1.1px!important;text-transform:uppercase!important;
+}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art strong{
+  display:block!important;max-width:100%!important;color:#272d32!important;
+  font:800 19px/1.12 'Manrope'!important;letter-spacing:-.5px!important;
+}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art small{
+  display:block!important;max-width:95%!important;color:#016a95!important;
+  font:700 9px/1.35 'Manrope'!important;opacity:1!important;
+}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .credential-category{color:#016a95!important}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .credential-name{color:#272d32!important}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .credential-link{color:#016a95!important}
