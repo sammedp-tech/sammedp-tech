@@ -25,3 +25,34 @@
 .about-outline{border-color:#ffffff70;color:#fff}
 @media(max-width:900px){.about-intro{gap:35px}.recognition-grid{gap:35px}}
 @media(max-width:620px){.about-intro,.recognition-grid{grid-template-columns:1fr;gap:30px}.about-copy h2{font-size:27px}.career-list article{grid-template-columns:1fr;gap:6px;padding:17px 0}.about-section-title{font-size:25px}}
+
+/* Refined About page visuals */
+.about-intro{grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+.about-copy h2{max-width:430px}
+.about-journey{min-width:0}
+.about-body{font-size:13px;line-height:1.85;margin:0 0 20px;color:#647b8d}
+.about-pillars{border:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pillar-card{position:relative;min-height:245px;padding:20px 17px 16px;border:1px solid #dfe9f0;border-radius:9px;background:linear-gradient(155deg,#f5faff 0%,#fff 72%);box-shadow:0 8px 24px #102a4308;display:flex;flex-direction:column;overflow:hidden}
+.pillar-card:after{content:'';position:absolute;width:90px;height:90px;border-radius:50%;background:#e6f2fa;right:-42px;top:-42px}
+.pillar-number{font:800 10px 'Manrope';letter-spacing:1px;color:#6e9dbb}
+.pillar-icon{display:grid;place-items:center;width:38px;height:38px;margin:20px 0 13px;border-radius:9px;background:#e5f1f9;color:#216b9e;font-size:21px}
+.pillar-card h3{font:800 14px 'Manrope';color:var(--navy);margin:0 0 8px}
+.pillar-card p{font-size:10px;line-height:1.7;color:#6e8291;margin:0 0 16px}
+.pillar-foot{margin-top:auto;padding-top:11px;border-top:1px solid #e4edf3;font:800 7px 'Manrope';letter-spacing:.7px;color:#7e9aab}
+.career-list{display:none}
+.career-map{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:34px 0 8px}
+.career-track{position:absolute;left:9%;right:9%;top:49px;height:2px;background:linear-gradient(90deg,#b8d7e9,#2878b8)}
+.career-track span{display:none}
+.career-stop{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.career-marker{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid #9fc5dc;color:#397da7;font:800 9px 'Manrope';box-shadow:0 0 0 6px #f7fafc}
+.career-stop.current .career-marker{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 0 0 6px #e3eff7}
+.career-node{width:100%;min-height:180px;padding:17px 16px;border:1px solid #dfe8ee;border-radius:8px;background:#fff;box-shadow:0 8px 25px #102a4309}
+.career-stop.current .career-node{border-color:#b9d6e8;background:linear-gradient(145deg,#f0f8fd,#fff)}
+.career-node .career-period{display:block;font-size:8px;margin-bottom:9px}
+.career-node h3{font:800 15px 'Manrope';color:var(--navy);margin:0 0 7px}
+.career-node p{font-size:10px;line-height:1.65;color:#657b8b;margin:0 0 7px}
+.career-node small{font-size:9px;color:#2878b8;font-weight:700}
+.closing-cta .about-outline{color:#fff!important;border:1px solid #b8d4e5!important;background:transparent!important}
+.closing-cta .about-outline:hover{background:#fff!important;color:var(--navy)!important;border-color:#fff!important}
+@media(max-width:900px){.about-intro{grid-template-columns:1fr;gap:28px}.career-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.career-track{display:none}.career-stop{gap:10px}}
+@media(max-width:620px){.about-pillars{grid-template-columns:1fr}.pillar-card{min-height:0}.pillar-icon{margin:13px 0 10px}.career-map{grid-template-columns:1fr;gap:14px;padding:10px 0}.career-stop{display:grid;grid-template-columns:32px 1fr;align-items:start;gap:12px}.career-node{min-height:0}.career-marker{margin-top:8px}.about-copy h2{font-size:27px}}
