@@ -255,3 +255,16 @@ section.section.wrap.about-recognition .credential-card.cyberark-defender .badge
 section.section.wrap.about-recognition .credential-card.cyberark-defender .credential-category{color:#016a95!important}
 section.section.wrap.about-recognition .credential-card.cyberark-defender .credential-name{color:#272d32!important}
 section.section.wrap.about-recognition .credential-card.cyberark-defender .credential-link{color:#016a95!important}
+
+
+/* CyberArk Defender artwork: use an explicit vector so the badge never collapses to a blank panel */
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art.cyberark-art{
+  display:block!important;position:relative!important;width:100%!important;min-height:0!important;
+  height:auto!important;aspect-ratio:1/1!important;padding:0!important;overflow:hidden!important;
+  background:#f7fafb!important;border:1px solid #d6e2e8!important;border-radius:8px!important;
+}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art.cyberark-art:before,
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art.cyberark-art:after{content:none!important;display:none!important}
+section.section.wrap.about-recognition .credential-card.cyberark-defender .badge-art.cyberark-art svg{
+  display:block!important;width:100%!important;height:100%!important;min-height:0!important;
+}
