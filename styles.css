@@ -188,3 +188,17 @@ section.section.wrap.about-recognition .recognition-detail p:last-child{margin:0
 section.section.wrap.about-recognition .recognition-count{display:inline-block;margin-left:4px;padding:1px 6px;border-radius:10px;background:#edf5fa;color:#2873a7;font-size:10px;vertical-align:1px}
 @media(max-width:760px){section.section.wrap.about-recognition .recognition-timeline{grid-template-columns:1fr}}
 @media(max-width:620px){section.section.wrap.about-recognition .recognition-item{grid-template-columns:76px minmax(0,1fr);gap:10px;padding-bottom:20px}section.section.wrap.about-recognition .recognition-detail h3{font-size:12px}}
+
+
+/* Compact recognition presentation */
+section.section.wrap.about-recognition .recognition-intro{margin:6px 0 18px!important;max-width:700px!important}
+section.section.wrap.about-recognition .recognition-timeline.recognition-compact{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px 14px!important}
+section.section.wrap.about-recognition .recognition-compact .recognition-item{display:grid!important;grid-template-columns:72px minmax(0,1fr)!important;gap:10px!important;align-items:start!important;padding:13px 14px!important;border:1px solid #e3ebf0!important;border-radius:8px!important;background:#fff!important}
+section.section.wrap.about-recognition .recognition-compact .recognition-date{padding-top:2px!important;font-size:8px!important;letter-spacing:.45px!important;white-space:normal!important}
+section.section.wrap.about-recognition .recognition-compact .recognition-detail{padding:0 0 0 12px!important;border-left:1px solid #dce9f1!important}
+section.section.wrap.about-recognition .recognition-compact .recognition-detail:before{left:-5px!important;width:7px!important;height:7px!important;top:4px!important}
+section.section.wrap.about-recognition .recognition-compact .recognition-detail h3{font-size:11px!important;line-height:1.35!important;margin-bottom:3px!important}
+section.section.wrap.about-recognition .recognition-compact .recognition-meta{font-size:8px!important;line-height:1.4!important;margin-bottom:4px!important}
+section.section.wrap.about-recognition .recognition-compact .recognition-detail p:last-child{font-size:10px!important;line-height:1.45!important}
+section.section.wrap.about-recognition .recognition-compact .recognition-count{font-size:9px!important;padding:0 5px!important}
+@media(max-width:760px){section.section.wrap.about-recognition .recognition-timeline.recognition-compact{grid-template-columns:1fr!important}}
