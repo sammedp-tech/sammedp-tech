@@ -56,3 +56,26 @@
 .closing-cta .about-outline:hover{background:#fff!important;color:var(--navy)!important;border-color:#fff!important}
 @media(max-width:900px){.about-intro{grid-template-columns:1fr;gap:28px}.career-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.career-track{display:none}.career-stop{gap:10px}}
 @media(max-width:620px){.about-pillars{grid-template-columns:1fr}.pillar-card{min-height:0}.pillar-icon{margin:13px 0 10px}.career-map{grid-template-columns:1fr;gap:14px;padding:10px 0}.career-stop{display:grid;grid-template-columns:32px 1fr;align-items:start;gap:12px}.career-node{min-height:0}.career-marker{margin-top:8px}.about-copy h2{font-size:27px}}
+
+/* Client experience refinement */
+.timeline{max-width:1080px;margin:34px auto 0}
+.timeline:before{left:158px;width:2px;background:linear-gradient(180deg,#9fc8df 0%,#dce8ef 100%)}
+.timeline-item{grid-template-columns:132px 52px minmax(0,1fr);padding-bottom:28px}
+.timeline-date{font-size:9px;line-height:1.6;letter-spacing:.7px;color:#58758a;padding-top:26px}
+.timeline-marker:before{width:12px;height:12px;background:#fff;border:3px solid #4c91bb;box-shadow:0 0 0 5px #edf5fa;margin-top:27px}
+.timeline-item.current .timeline-marker:before{background:#269b83;border-color:#fff;box-shadow:0 0 0 5px #dff2eb}
+.timeline-card{position:relative;border:1px solid #dce7ee;border-radius:10px;padding:25px 28px 23px;box-shadow:0 7px 24px #102a4308;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.timeline-card:hover{transform:translateY(-2px);border-color:#b8d4e5;box-shadow:0 14px 34px #102a4312}
+.timeline-item.current .timeline-card{border-color:#b8d8e9;background:linear-gradient(140deg,#f4faff 0%,#fff 70%)}
+.timeline-item.current .timeline-card:before{content:'CURRENT ENGAGEMENT';position:absolute;top:0;right:0;padding:7px 11px;border-radius:0 9px 0 8px;background:#e6f4ef;color:#247d69;font:800 7px 'Manrope';letter-spacing:1px}
+.timeline-card.compact{min-height:130px;padding:22px 25px}
+.timeline-card.compact .timeline-head{align-items:center}
+.timeline-card.compact .timeline-head h3{font-size:17px}
+.timeline-card.compact .industry{font-size:9px;letter-spacing:.25px;color:#7b91a0}
+.timeline-head h3{font-size:20px;letter-spacing:-.35px}
+.timeline-card ul{margin-top:15px}
+.timeline-card li{padding-left:2px}
+.timeline-card .tags span{border:1px solid #e2ebf1;background:#f5f8fa}
+.role-label{border:1px solid #e2ebf1;background:#f7fafc;color:#416780}
+@media(max-width:900px){.timeline:before{left:124px}.timeline-item{grid-template-columns:100px 48px minmax(0,1fr)}.timeline-card{padding:21px}}
+@media(max-width:620px){.timeline{margin-top:25px}.timeline:before{left:6px}.timeline-item{grid-template-columns:18px minmax(0,1fr);gap:0;padding-bottom:20px}.timeline-date{grid-column:2;padding:0 0 8px;font-size:8px}.timeline-marker{grid-column:1;grid-row:1 / span 2}.timeline-marker:before{margin-top:4px}.timeline-card,.timeline-card.compact{grid-column:2;padding:17px;border-radius:8px}.timeline-card.compact{min-height:0}.timeline-card.compact .timeline-head{align-items:flex-start}.timeline-card.compact .timeline-head h3{font-size:16px}.timeline-item.current .timeline-card:before{position:static;display:inline-block;margin:-17px -17px 14px;padding:6px 9px;border-radius:8px 0 7px 0}.timeline-head h3{font-size:18px}}
