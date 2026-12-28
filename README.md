@@ -39,11 +39,9 @@ For engagement context and additional project detail, see the [Client Experience
 
 ### Certifications & Credly badges
 
-View my [Credly badge wallet](https://www.credly.com/users/sammed-patil.5d793894/badges/credly) for the current list of issued and verifiable credentials.
-
 Selected professional credentials recorded in my experience profile include SailPoint Identity Security Professional, BeyondTrust Certified Implementation Engineer – Password Safe, CyberArk PAM Defender, SailPoint Identity Security Leader, BeyondTrust Privileged Remote Access Administrator, CyberArk Certified Trustee, Nessus Certificate of Proficiency, AWS Business Professional and AWS Technical Professional.
 
-View the [Credly badge wallet](https://www.credly.com/users/sammed-patil.5d793894/badges/credly) for badge details and verification. Deloitte Certified US-issued badges are excluded from this profile.
+Deloitte Certified US-issued badges are excluded from this profile.
 
 ### Connect
 
