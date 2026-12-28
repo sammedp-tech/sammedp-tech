@@ -124,3 +124,26 @@
 .credly-wallet{display:inline-block;margin:0;padding:8px 12px;border:1px solid #d5e3ec;border-radius:6px;font:700 10px 'Manrope';color:var(--blue);white-space:nowrap;text-decoration:none}
 @media(max-width:900px){.badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.recognition-block{margin-bottom:32px}}
 @media(max-width:620px){.recognition-list{grid-template-columns:1fr;row-gap:0}.credentials-heading{align-items:flex-start;flex-direction:column;gap:10px}.badge-grid{grid-template-columns:1fr}.credential-card{min-height:112px;padding:16px}.credentials-column{padding-top:26px}}
+
+
+/* Final layout: credentials follow recognition across the full page width */
+section.section.wrap.about-recognition{display:block!important;grid-template-columns:minmax(0,1fr)!important;gap:0!important}
+section.section.wrap.about-recognition>.recognition-block{width:100%;max-width:none;margin:0 0 34px}
+section.section.wrap.about-recognition .recognition-list{max-width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+section.section.wrap.about-recognition>.credentials-column{display:block;width:100%;max-width:none;margin:0;padding-top:28px;border-top:1px solid #e3ebf0}
+section.section.wrap.about-recognition .credentials-heading{align-items:flex-end}
+section.section.wrap.about-recognition .credentials-intro{max-width:none}
+section.section.wrap.about-recognition .badge-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+section.section.wrap.about-recognition .credential-card{min-height:145px;padding:14px 12px}
+section.section.wrap.about-recognition .credential-name{font-size:11px;line-height:1.4}
+section.section.wrap.about-recognition .credential-category{font-size:7px;letter-spacing:.55px}
+section.section.wrap.about-recognition .credential-link{font-size:9px}
+@media(max-width:900px){
+ section.section.wrap.about-recognition .badge-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ section.section.wrap.about-recognition .badge-grid{grid-template-columns:repeat(6,minmax(145px,1fr));overflow-x:auto;padding:0 0 12px}
+ section.section.wrap.about-recognition .credential-card{min-height:140px}
+ section.section.wrap.about-recognition .recognition-list{grid-template-columns:1fr}
+ section.section.wrap.about-recognition .credentials-heading{align-items:flex-start;flex-direction:column}
+}
