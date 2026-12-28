@@ -41,8 +41,6 @@ For engagement context and additional project detail, see the [Client Experience
 
 Selected professional credentials recorded in my experience profile include SailPoint Identity Security Professional, BeyondTrust Certified Implementation Engineer – Password Safe, CyberArk PAM Defender, SailPoint Identity Security Leader, BeyondTrust Privileged Remote Access Administrator, CyberArk Certified Trustee, Nessus Certificate of Proficiency, AWS Business Professional and AWS Technical Professional.
 
-Deloitte Certified US-issued badges are excluded from this profile.
-
 ### Connect
 
 <p>
