@@ -1,52 +1,53 @@
-<h1 align="center">Sammed Patil</h1>
-<h3 align="center">Identity Security | PAM · IGA · NHIM | Architecture & Engineering</h3>
+# Sammed Patil
 
-<p align="center">
-  <a href="https://sammedp-tech.github.io/sammedp-tech/">Portfolio</a> ·
-  <a href="https://sammedp-tech.github.io/sammedp-tech/about.html">About Me</a> ·
-  <a href="https://sammedp-tech.github.io/sammedp-tech/clients.html">Client Experience</a> ·
-  <a href="https://www.credly.com/users/sammed-patil.5d793894/badges/credly">Credly Badges</a>
-</p>
+**Identity Security & Transformation Leader**  
+PAM · IGA · NHIM · Cloud Identity Security · Enterprise Security Architecture
 
----
+[Portfolio website](https://sammedp-tech.github.io/sammedp-tech/) · [LinkedIn](https://www.linkedin.com/in/sammed-patil/) · [Email](mailto:sammedpatil007@gmail.com)
 
-### Technical focus
+## Profile
 
-I work across identity security architecture and engineering, with a focus on privileged access, identity governance and non-human identities in enterprise, cloud and hybrid environments.
+I lead identity security transformations by combining technical expertise, solution architecture and delivery leadership. I bring structure to complex engagements, build trusted client relationships and translate security requirements into practical enterprise solutions.
 
-- **Privileged Access Management:** CyberArk, BeyondTrust, privileged account lifecycle, session controls and endpoint privilege management.
-- **Identity Governance:** SailPoint Identity Security Cloud, identity lifecycle, access governance and integrations.
-- **Non-Human Identity:** Service accounts, machine identities and governance patterns.
-- **Cloud & infrastructure:** Microsoft Entra ID, Azure, AWS, Active Directory and Windows Server.
-- **Automation & integration:** PowerShell, Python, REST APIs, SIEM, SSO and MFA integrations.
+I have 9+ years of experience across Privileged Access Management, Identity Governance, cloud identity security, infrastructure security, automation and enterprise delivery.
 
-### Tools & technologies
+## Portfolio pages
 
-| Identity security | Cloud & infrastructure | Engineering |
-|---|---|---|
-| CyberArk | Microsoft Azure | PowerShell |
-| BeyondTrust | Microsoft Entra ID | Python |
-| SailPoint | AWS | REST APIs |
-| Saviynt | Active Directory | Automation & integration |
-| PAM · IGA · NHIM | Windows Server | Architecture & documentation |
+- [Home](https://sammedp-tech.github.io/sammedp-tech/)
+- [About Me](https://sammedp-tech.github.io/sammedp-tech/about.html)
+- [Leadership & Delivery](https://sammedp-tech.github.io/sammedp-tech/leadership.html)
+- [Client Experience](https://sammedp-tech.github.io/sammedp-tech/clients.html)
+- [Architecture & Engineering](https://sammedp-tech.github.io/sammedp-tech/architecture.html)
 
-### Selected engineering outcomes
+## Selected outcomes
 
-- Built PowerShell and API-based migration automation, reducing manual intervention by **40%** in a documented delivery.
-- Contributed to identity security solution architecture, proof of concepts, migration planning and implementation delivery.
+- Reduced manual PAM migration effort by 40% through PowerShell automation.
+- Supported successful Tier-0 privileged access implementation across four regions, with zero reported defects.
+- Provided technical leadership to a 10-member delivery team.
+- Contributed to seven RFP engagements and three Inter-Firm Agreements.
 
-For engagement context and additional project detail, see the [Client Experience page](https://sammedp-tech.github.io/sammedp-tech/clients.html).
+## Core technology areas
 
-### Certifications & Credly badges
+| Area | Platforms and capabilities |
+|---|---|
+| PAM | CyberArk Privileged Cloud, PAS, AAM, EPM; BeyondTrust Password Safe, PRA, EPM |
+| IGA | SailPoint Identity Security Cloud, JML lifecycle, connectors and governance |
+| Cloud identity | Microsoft Entra ID, Active Directory, AWS, Azure, Secure Cloud Access, Zero Standing Privileges |
+| Engineering | PowerShell, Python, REST APIs, migration and onboarding automation |
+| Infrastructure | Windows Server, AD DS, DNS, Group Policy, Linux, VMware and VirtualBox |
 
-Selected professional credentials recorded in my experience profile include SailPoint Identity Security Professional, BeyondTrust Certified Implementation Engineer – Password Safe, CyberArk PAM Defender, SailPoint Identity Security Leader, BeyondTrust Privileged Remote Access Administrator, CyberArk Certified Trustee, Nessus Certificate of Proficiency, AWS Business Professional and AWS Technical Professional.
+## Certifications
 
-### Connect
+- SailPoint Identity Security Professional Credential
+- SailPoint Identity Security Leader Credential
+- CyberArk Defender – PAM
+- BeyondTrust Certified Implementation Engineer – Password Safe
+- Nessus Certificate of Proficiency
 
-<p>
-  <a href="https://www.linkedin.com/in/sammed-patil/"><img src="https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.credly.com/users/sammed-patil.5d793894/badges/credly"><img src="https://img.shields.io/badge/Credly-Verified%20Badges-F36C21?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"></a>
-  <a href="mailto:sammedpatil007@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
+## Contact
 
-[Visit my professional portfolio](https://sammedp-tech.github.io/sammedp-tech/)
+- Email: [sammedpatil007@gmail.com](mailto:sammedpatil007@gmail.com)
+- LinkedIn: [linkedin.com/in/sammed-patil](https://www.linkedin.com/in/sammed-patil/)
+- GitHub: [github.com/sammedp-tech](https://github.com/sammedp-tech)
+
+Client names and confidential customer-specific information are intentionally excluded from this public portfolio.
