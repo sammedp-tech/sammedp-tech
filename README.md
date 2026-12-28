@@ -1,17 +1,17 @@
 <h1 align="center">👋 Hi, I'm <strong>Sammed Patil</strong></h1>
-<h3 align="center">PAM Specialist | Cybersecurity Implementation Engineer (BeyondTrust & CyberArk) | Solving Privileged Access Problems</h3>
+<h3 align="center">PAM & IGA Specialist | Cybersecurity Implementation Engineer (BeyondTrust, CyberArk & SailPoint) | Solving Identity & Privileged Access Problems</h3>
 
 ---
 
 ### 🔐 About Me
 Cybersecurity Engineer with 8+ years of experience in designing and implementing secure, scalable cloud and on-premise solutions.
 
-I specialize in **Privileged Access Management (PAM)**, **Identity & Access Management (IAM)** and **Non-Human Identity Management (NHIM)** across hybrid environments. I bring structure to complex situations by architecting end-to-end identity security solutions that reduce risk, strengthen compliance and improve operational efficiency.
+I specialize in **Privileged Access Management (PAM)**, **Identity Governance & Access Management (IGA)** and **Non-Human Identity Management (NHIM)** across hybrid environments. I bring structure to complex situations by architecting end-to-end identity security solutions that reduce risk, strengthen compliance and improve operational efficiency.
 
 ---
 
 ### 💼 Core Expertise
-- PAM | IAM | NHIM  
+- PAM | IGA | NHIM  
 - Privileged Access Security Architecture & Implementation  
 - Access Governance & Identity Lifecycle Automation  
 - Privileged Account Onboarding & Hardening  
@@ -32,8 +32,8 @@ I specialize in **Privileged Access Management (PAM)**, **Identity & Access Mana
 
 ### 🧠 Career Highlights
 - Implemented **PAM for 2.1M+ privileged accounts across 13 global environments**
-- Designed high-level architecture for BeyondTrust, CyberArk PAM and EPM solutions including PoC, capacity planning, migration strategies and phased rollout.
-- Developed **PAM migration automation using PowerShell + APIs** — reduced workload by 50%
+- Designed high-level architecture for BeyondTrust, CyberArk PAM and EPM, SailPopint solutions including PoC, capacity planning, migration strategies and phased rollout.
+- Developed **IAM/PAM migration automation using PowerShell + APIs** — reduced workload by 50%
 - Automated **service account lifecycle notifications** improving hygiene and accountability.
 - Designed **NHIM governance model across cloud, on-prem and hybrid platforms**.
 - Worked on **7+ RFPs** related to Identity Security & PAM implementation.
@@ -46,7 +46,7 @@ I specialize in **Privileged Access Management (PAM)**, **Identity & Access Mana
 | Category | Awards |
 |---------|--------|
 | **Technical Excellence & Delivery** | • Technical Excellence Award — May ’21 |
-| **High Impact & Outstanding Performance** | • Spot Award ×3 — Nov ’25, Jul ’25, Mar ’25 • Bravo Award ×3 — Jan ’23 • Extra Miler Award — Apr ’23 |
+| **High Impact & Outstanding Performance** | • Spot Award ×4 — May ’26, Nov ’25, Jul ’25, Mar ’25 • Bravo Award ×3 — Jan ’23 • Extra Miler Award — Apr ’23 |
 | **Collaboration & Client Appreciation** | • Team Recognition Award — Jan ’24 • Best Ally Award ×2 — Dec ’23 |
 | **Leadership & Growth Potential** | • TCS Digital Cadre — Sep ’19 • Star Team Award — Jan ’18 |
 
@@ -72,14 +72,14 @@ I specialize in **Privileged Access Management (PAM)**, **Identity & Access Mana
 ---
 
 ### 📌 What I’m Working On
-- Deepening expertise in PAM & NHIM consulting  
+- Deepening expertise in IGA, PAM & NHIM consulting  
 - Automation of identity security workflows  
 - Productized cybersecurity services & reusable components  
 
 ---
 
 ### 🤝 Let's Collaborate
-If you’re working on cybersecurity automation, PAM/NHIM solutions, or real-world identity security challenges — **I’d love to connect.**
+If you’re working on cybersecurity automation, IGA/PAM/NHIM solutions, or real-world identity security challenges — **I’d love to connect.**
 
 ---
 
