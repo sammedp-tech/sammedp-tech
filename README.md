@@ -54,6 +54,7 @@ I specialize in **Privileged Access Management (PAM)**, **Identity & Access Mana
 ---
 
 ### 🎓 Certifications
+- **SailPoint Identity Security Professional Credential**
 - **Certified Implementation Engineer – Password Safe**  
 - **CyberArk Defender – PAM**
 - **Non-Human Identity Fundamentals certified profesional by Oasis Security**  
