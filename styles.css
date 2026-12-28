@@ -173,3 +173,18 @@ section.section.wrap.about-recognition .credential-name{display:block!important;
 section.section.wrap.about-recognition .credential-link{display:block!important;margin-top:auto!important;padding-top:12px!important;font:700 9px/1.3 'Manrope'!important;color:var(--blue)!important}
 @media(max-width:1050px){section.section.wrap.about-recognition .badge-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 @media(max-width:620px){section.section.wrap.about-recognition{width:calc(100% - 36px)!important}section.section.wrap.about-recognition .badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}section.section.wrap.about-recognition .badge-art{min-height:145px!important}section.section.wrap.about-recognition .credentials-heading{align-items:flex-start!important;flex-direction:column!important}}
+
+
+/* Recognition awards timeline */
+section.section.wrap.about-recognition .recognition-intro{max-width:760px;margin:10px 0 24px;color:#718394;font-size:12px;line-height:1.75}
+section.section.wrap.about-recognition .recognition-timeline{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;row-gap:0;list-style:none;margin:0;padding:0}
+section.section.wrap.about-recognition .recognition-item{position:relative;display:grid;grid-template-columns:86px minmax(0,1fr);gap:15px;min-width:0;padding:0 0 23px 0}
+section.section.wrap.about-recognition .recognition-date{position:relative;display:block;padding-top:3px;color:#2873a7;font:800 9px/1.5 'Manrope';letter-spacing:.7px;white-space:nowrap}
+section.section.wrap.about-recognition .recognition-detail{position:relative;min-width:0;padding:0 0 0 16px;border-left:2px solid #dce9f1}
+section.section.wrap.about-recognition .recognition-detail:before{content:"";position:absolute;left:-6px;top:4px;width:10px;height:10px;border:2px solid #fff;border-radius:50%;background:#2580b8;box-shadow:0 0 0 1px #b9d6e6}
+section.section.wrap.about-recognition .recognition-detail h3{margin:0 0 4px;color:var(--navy);font:800 13px/1.4 'Manrope'}
+section.section.wrap.about-recognition .recognition-meta{margin:0 0 6px;color:#6d8799;font:700 9px/1.5 'Manrope'}
+section.section.wrap.about-recognition .recognition-detail p:last-child{margin:0;color:#536a7b;font-size:11px;line-height:1.65}
+section.section.wrap.about-recognition .recognition-count{display:inline-block;margin-left:4px;padding:1px 6px;border-radius:10px;background:#edf5fa;color:#2873a7;font-size:10px;vertical-align:1px}
+@media(max-width:760px){section.section.wrap.about-recognition .recognition-timeline{grid-template-columns:1fr}}
+@media(max-width:620px){section.section.wrap.about-recognition .recognition-item{grid-template-columns:76px minmax(0,1fr);gap:10px;padding-bottom:20px}section.section.wrap.about-recognition .recognition-detail h3{font-size:12px}}
