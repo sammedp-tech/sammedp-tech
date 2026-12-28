@@ -147,3 +147,29 @@ section.section.wrap.about-recognition .credential-link{font-size:9px}
  section.section.wrap.about-recognition .recognition-list{grid-template-columns:1fr}
  section.section.wrap.about-recognition .credentials-heading{align-items:flex-start;flex-direction:column}
 }
+
+/* Credential gallery artwork and alignment */
+section.section.wrap.about-recognition{display:block!important;width:min(100% - 56px,1180px)!important;max-width:1180px!important;margin-left:auto!important;margin-right:auto!important}
+section.section.wrap.about-recognition>.recognition-block{display:block!important;width:100%!important;max-width:none!important;margin:0 0 34px!important}
+section.section.wrap.about-recognition>.credentials-column{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding-top:28px!important;border-top:1px solid #e3ebf0}
+section.section.wrap.about-recognition .badge-grid{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;align-items:stretch!important;gap:12px!important;width:100%!important}
+section.section.wrap.about-recognition .credential-card{display:flex!important;flex-direction:column!important;align-items:stretch!important;min-width:0!important;min-height:0!important;height:100%!important;padding:10px!important;overflow:hidden!important;border:1px solid #e0e8ee!important;border-radius:10px!important;background:#fff!important}
+section.section.wrap.about-recognition .badge-art{position:relative!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:7px!important;width:100%!important;min-height:138px!important;aspect-ratio:1/1!important;padding:13px 8px!important;overflow:hidden!important;border-radius:7px!important;text-align:center!important;color:#fff!important}
+section.section.wrap.about-recognition .badge-art:before{content:""!important;position:absolute!important;inset:7%!important;border:2px solid #ffffff80!important;border-radius:17%!important}
+section.section.wrap.about-recognition .badge-art span,section.section.wrap.about-recognition .badge-art strong,section.section.wrap.about-recognition .badge-art small{position:relative!important;z-index:1!important;display:block!important;max-width:100%!important}
+section.section.wrap.about-recognition .badge-art span{font:800 10px/1.2 'Manrope'!important}
+section.section.wrap.about-recognition .badge-art strong{font:800 clamp(11px,1vw,15px)/1.2 'Manrope'!important}
+section.section.wrap.about-recognition .badge-art small{font:700 9px/1.3 'DM Sans'!important;opacity:.94!important}
+section.section.wrap.about-recognition .bt-implementation .badge-art{background:linear-gradient(155deg,#ff5b0b 0 48%,#3210a8 100%)!important}
+section.section.wrap.about-recognition .bt-admin .badge-art{background:linear-gradient(155deg,#2010a4 0 55%,#f05a24 100%)!important}
+section.section.wrap.about-recognition .sailpoint-pro .badge-art{background:linear-gradient(145deg,#fff,#eaf3ff)!important;color:#123d91!important;border:1px solid #d9e5f5!important}
+section.section.wrap.about-recognition .sailpoint-pro .badge-art:before,section.section.wrap.about-recognition .sailpoint-leader .badge-art:before{border-color:#164a9a!important}
+section.section.wrap.about-recognition .sailpoint-leader .badge-art{background:linear-gradient(145deg,#dff7ff,#fff)!important;color:#10418e!important;border:1px solid #cdeafa!important}
+section.section.wrap.about-recognition .nhi-badge .badge-art{background:linear-gradient(145deg,#57218c,#bd79e9 60%,#32116a)!important}
+section.section.wrap.about-recognition .falaina-badge .badge-art{background:linear-gradient(145deg,#fff,#e8f5fb)!important;color:#07517c!important;border:1px solid #c9e2f1!important}
+section.section.wrap.about-recognition .falaina-badge .badge-art:before{border-color:#6ea8c8!important}
+section.section.wrap.about-recognition .credential-category{display:block!important;margin-top:11px!important;font:800 7px/1.4 'Manrope'!important;letter-spacing:.45px!important;color:#7892a4!important;overflow-wrap:anywhere!important}
+section.section.wrap.about-recognition .credential-name{display:block!important;margin:5px 0 0!important;font:800 11px/1.4 'Manrope'!important;color:var(--navy)!important;overflow-wrap:anywhere!important}
+section.section.wrap.about-recognition .credential-link{display:block!important;margin-top:auto!important;padding-top:12px!important;font:700 9px/1.3 'Manrope'!important;color:var(--blue)!important}
+@media(max-width:1050px){section.section.wrap.about-recognition .badge-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:620px){section.section.wrap.about-recognition{width:calc(100% - 36px)!important}section.section.wrap.about-recognition .badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}section.section.wrap.about-recognition .badge-art{min-height:145px!important}section.section.wrap.about-recognition .credentials-heading{align-items:flex-start!important;flex-direction:column!important}}
