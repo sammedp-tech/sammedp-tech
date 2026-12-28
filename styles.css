@@ -211,3 +211,9 @@ section.section.wrap.about-recognition .recognition-award-card h3{margin:0 0 7px
 section.section.wrap.about-recognition .recognition-award-card p{margin:0;color:#536a7b;font-size:10px;line-height:1.55}
 @media(max-width:900px){section.section.wrap.about-recognition .recognition-awards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){section.section.wrap.about-recognition .recognition-awards-grid{grid-template-columns:1fr}section.section.wrap.about-recognition .recognition-award-card{min-height:0}}
+
+/* CyberArk Defender credential badge */
+section.section.wrap.about-recognition .cyberark-defender .badge-art{background:linear-gradient(145deg,#f7fbff 0%,#e4edf8 48%,#153f78 49%,#092957 100%)!important;color:#123c70!important;border:1px solid #c8d8e9!important}
+section.section.wrap.about-recognition .cyberark-defender .badge-art:before{border-color:#6e91b8!important}
+section.section.wrap.about-recognition .cyberark-defender .badge-art small{color:#fff!important}
+section.section.wrap.about-recognition .cyberark-defender .credential-link{color:#2873a7!important}
