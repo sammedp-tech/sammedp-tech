@@ -1,16 +1,16 @@
 <h1 align="center">Sammed Patil</h1>
-<h3 align="center">Identity Security | PAM · IGA · NHIM | Architecture & Engineering</h3>
+<h3 align="center">Identity Security Leader | PAM · IGA · NHIM | Architecture & Delivery</h3>
 
 <p align="center">
   <a href="https://sammedp-tech.github.io/sammedp-tech/">Portfolio</a> ·
   <a href="https://sammedp-tech.github.io/sammedp-tech/about.html">About Me</a> ·
-  <a href="https://sammedp-tech.github.io/sammedp-tech/clients.html">Client Experience</a> ·
+  <a href="https://sammedp-tech.github.io/sammedp-tech/clients.html">Client Experience</a> ·\n  <a href="https://sammedp-tech.github.io/sammedp-tech/leadership.html">Leadership & Delivery</a> ·
   <a href="https://www.credly.com/users/sammed-patil.5d793894/badges/credly">Credly Badges</a>
 </p>
 
 ---
 
-### Technical focus
+### Leadership & delivery\n\nI lead and coordinate technical teams of **5–10**, combining solution architecture and design authority with hands-on delivery leadership. My work includes client and stakeholder communication, mentoring and guiding engineers, effort estimation, delivery planning, and technical contributions to proposals and RFP responses.\n\nSee the [Leadership & Delivery page](https://sammedp-tech.github.io/sammedp-tech/leadership.html) for the scope of my leadership responsibilities and selected anonymised engagement examples.\n\n### Technical focus
 
 I work across identity security architecture and engineering, with a focus on privileged access, identity governance and non-human identities in enterprise, cloud and hybrid environments.
 
@@ -33,7 +33,7 @@ I work across identity security architecture and engineering, with a focus on pr
 ### Selected engineering outcomes
 
 - Built PowerShell and API-based migration automation, reducing manual intervention by **40%** in a documented delivery.
-- Contributed to identity security solution architecture, proof of concepts, migration planning and implementation delivery.
+- Contributed to identity security solution architecture, proof of concepts, migration planning and implementation delivery.\n- Led and coordinated technical teams of 5–10, guided engineers and engaged client stakeholders across solution design and delivery activities.
 
 For engagement context and additional project detail, see the [Client Experience page](https://sammedp-tech.github.io/sammedp-tech/clients.html).
 
