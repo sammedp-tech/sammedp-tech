@@ -79,3 +79,29 @@
 .role-label{border:1px solid #e2ebf1;background:#f7fafc;color:#416780}
 @media(max-width:900px){.timeline:before{left:124px}.timeline-item{grid-template-columns:100px 48px minmax(0,1fr)}.timeline-card{padding:21px}}
 @media(max-width:620px){.timeline{margin-top:25px}.timeline:before{left:6px}.timeline-item{grid-template-columns:18px minmax(0,1fr);gap:0;padding-bottom:20px}.timeline-date{grid-column:2;padding:0 0 8px;font-size:8px}.timeline-marker{grid-column:1;grid-row:1 / span 2}.timeline-marker:before{margin-top:4px}.timeline-card,.timeline-card.compact{grid-column:2;padding:17px;border-radius:8px}.timeline-card.compact{min-height:0}.timeline-card.compact .timeline-head{align-items:flex-start}.timeline-card.compact .timeline-head h3{font-size:16px}.timeline-item.current .timeline-card:before{position:static;display:inline-block;margin:-17px -17px 14px;padding:6px 9px;border-radius:8px 0 7px 0}.timeline-head h3{font-size:18px}}
+
+
+/* Verified credential gallery */
+.credentials-intro{font-size:11px;line-height:1.8;color:#718394;margin:-12px 0 20px;max-width:440px}
+.badge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.credential-card{display:flex;flex-direction:column;min-width:0;padding:12px;border:1px solid #e0e8ee;border-radius:9px;background:#fff;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.credential-card:hover{transform:translateY(-3px);border-color:#b8d4e5;box-shadow:0 12px 28px #102a4312}
+.badge-art{aspect-ratio:1/1;max-height:190px;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:14px;text-align:center;border-radius:6px;color:#fff;overflow:hidden;position:relative}
+.badge-art:before{content:'';position:absolute;inset:8%;border:2px solid #ffffff70;border-radius:18%}
+.badge-art span,.badge-art strong,.badge-art small{position:relative;z-index:1}
+.badge-art span{font:800 10px 'Manrope';letter-spacing:.5px}
+.badge-art strong{font:800 clamp(12px,1.2vw,17px)/1.25 'Manrope'}
+.badge-art small{font:700 9px 'DM Sans';opacity:.9}
+.bt-implementation .badge-art{background:linear-gradient(155deg,#ff5b0b 0 48%,#3210a8 100%)}
+.bt-admin .badge-art{background:linear-gradient(155deg,#2010a4 0 55%,#f05a24 100%)}
+.sailpoint-pro .badge-art{background:linear-gradient(145deg,#fff,#eaf3ff);color:#123d91;border:1px solid #d9e5f5}
+.sailpoint-pro .badge-art:before,.sailpoint-leader .badge-art:before{border-color:#164a9a}
+.sailpoint-leader .badge-art{background:linear-gradient(145deg,#dff7ff,#fff);color:#10418e;border:1px solid #cdeafa}
+.nhi-badge .badge-art{background:linear-gradient(145deg,#57218c,#bd79e9 60%,#32116a)}
+.falaina-badge .badge-art{background:linear-gradient(145deg,#fff,#e8f5fb);color:#07517c;border:1px solid #c9e2f1}
+.falaina-badge .badge-art:before{border-color:#6ea8c8}
+.credential-name{font:800 11px/1.45 'Manrope';color:var(--navy);margin:12px 0 4px}
+.credential-issuer{font-size:9px;color:#758a99;line-height:1.5}
+.credential-link{font:800 9px 'Manrope';color:var(--blue);margin-top:10px}
+.credly-wallet{margin-top:18px}
+@media(max-width:620px){.badge-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.credential-card{padding:8px}.badge-art{max-height:155px;padding:8px}.credential-name{font-size:10px}.credential-issuer{font-size:8px}}
