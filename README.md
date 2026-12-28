@@ -32,9 +32,7 @@ I work across identity security architecture and engineering, with a focus on pr
 
 ### Selected engineering outcomes
 
-- Contributed to privileged access programmes covering **2.1M+ privileged accounts across 13 global environments**.
 - Built PowerShell and API-based migration automation, reducing manual intervention by **40%** in a documented delivery.
-- Developed automation patterns for service-account lifecycle notifications, password operations and reporting.
 - Contributed to identity security solution architecture, proof of concepts, migration planning and implementation delivery.
 
 For engagement context and additional project detail, see the [Client Experience page](https://sammedp-tech.github.io/sammedp-tech/clients.html).
@@ -43,21 +41,9 @@ For engagement context and additional project detail, see the [Client Experience
 
 View my [Credly badge wallet](https://www.credly.com/users/sammed-patil.5d793894/badges/credly) for the current list of issued and verifiable credentials.
 
-Selected credentials listed in my professional profile:
-- SailPoint Identity Security Professional Credential
-- Certified Implementation Engineer – Password Safe
-- CyberArk Defender – PAM
-- Non-Human Identity Fundamentals
+Selected professional credentials recorded in my experience profile include SailPoint Identity Security Professional, BeyondTrust Certified Implementation Engineer – Password Safe, CyberArk PAM Defender, SailPoint Identity Security Leader, BeyondTrust Privileged Remote Access Administrator, CyberArk Certified Trustee, Nessus Certificate of Proficiency, AWS Business Professional and AWS Technical Professional.
 
-*The Credly link is the source of truth for badge issuers, award dates and verification. Deloitte Certified US-issued badges are intentionally excluded from this profile.*
-
-### Current interests
-
-- Identity security architecture and implementation
-- PAM and IGA modernisation
-- Non-human identity governance
-- Reusable automation and integrations
-- Windows Server and Active Directory homelabs
+View the [Credly badge wallet](https://www.credly.com/users/sammed-patil.5d793894/badges/credly) for badge details and verification. Deloitte Certified US-issued badges are excluded from this profile.
 
 ### Connect
 
