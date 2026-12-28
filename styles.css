@@ -202,3 +202,12 @@ section.section.wrap.about-recognition .recognition-compact .recognition-meta{fo
 section.section.wrap.about-recognition .recognition-compact .recognition-detail p:last-child{font-size:10px!important;line-height:1.45!important}
 section.section.wrap.about-recognition .recognition-compact .recognition-count{font-size:9px!important;padding:0 5px!important}
 @media(max-width:760px){section.section.wrap.about-recognition .recognition-timeline.recognition-compact{grid-template-columns:1fr!important}}
+
+/* Recognition cards use the same clean boxed language as credentials */
+section.section.wrap.about-recognition .recognition-awards-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+section.section.wrap.about-recognition .recognition-award-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:142px;padding:15px 16px;border:1px solid #e0e8ee;border-radius:9px;background:#fff}
+section.section.wrap.about-recognition .recognition-award-org{display:block;margin-bottom:9px;color:#7892a4;font:800 8px/1.4 'Manrope';letter-spacing:.55px}
+section.section.wrap.about-recognition .recognition-award-card h3{margin:0 0 7px;color:var(--navy);font:800 12px/1.4 'Manrope'}
+section.section.wrap.about-recognition .recognition-award-card p{margin:0;color:#536a7b;font-size:10px;line-height:1.55}
+@media(max-width:900px){section.section.wrap.about-recognition .recognition-awards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){section.section.wrap.about-recognition .recognition-awards-grid{grid-template-columns:1fr}section.section.wrap.about-recognition .recognition-award-card{min-height:0}}
